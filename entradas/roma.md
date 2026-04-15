@@ -5,3 +5,6 @@ Roma, conocida como la "Ciudad Eterna" y capital de Italia, es un núcleo metrop
 
 ## Recomendación
 Visitar el coliseo romano
+
+## Foto
+![](https://letralia.com/wp-content/uploads/2016/03/roma-1.jpg)

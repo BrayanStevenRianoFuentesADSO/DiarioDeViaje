@@ -5,3 +5,6 @@ La Gran Muralla China es una colosal red de fortificaciones defensivas, construi
 
 ## Recomendación
 subir en teleferico o telesilla
+
+## Foto
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT39ZOGD8q9DzfBC62MXwJltbaOx5k7XrtNA&s)

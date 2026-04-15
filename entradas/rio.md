@@ -5,3 +5,6 @@ Río de Janeiro, conocida como la "Cidade Maravilhosa", es la segunda ciudad má
 
 ## Recomendación
 visitar el monumento, el cristo redentor
+
+## Foto
+![](https://res.cloudinary.com/worldpackers/image/upload/c_fill,f_auto,q_auto,w_1024/v1/guides/article_cover/dtceexjjoji0w1ikkp2k?_a=BACAGSGT)

@@ -8,3 +8,6 @@ visitar el Empire state
 
 ## Foto
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu.jpg/330px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu.jpg)
+
+## informacion sobre Nueva york
+Nueva York, conocida como "la Gran Manzana" y "la ciudad que nunca duerme", es la ciudad más poblada de EE. UU. y un centro financiero, cultural y turístico global. Situada en el noreste del estado de Nueva York, destaca por sus cinco distritos (Manhattan, Brooklyn, Bronx, Queens y Staten Island), sus rascacielos y su inmensa diversidad
